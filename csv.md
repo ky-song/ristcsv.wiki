@@ -5,3 +5,4 @@
 zip to unzip to sql
 
 [센서데이터.zip](https://github.com/ky-song/ristcsv/files/9966633/default.zip)
+[댐퍼데이터.zip](https://github.com/ky-song/ristcsv/files/9966685/default.zip)
